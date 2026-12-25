@@ -1,0 +1,23 @@
+{
+  "name": "Voyage.Audio",
+  "rootNamespace": "Voyage",
+  "references": [
+    "Unity.Mathematics",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Voyage.Core",
+    "Voyage.Physics",
+    "Voyage.Sim",
+    "Voyage.Ships",
+    "Voyage.World"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

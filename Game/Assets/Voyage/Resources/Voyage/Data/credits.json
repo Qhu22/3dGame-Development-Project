@@ -1,0 +1,49 @@
+{
+ "sections": [
+  {
+   "title": "지도",
+   "lines": [
+    "해안선과 강: Natural Earth (공공 영역, naturalearthdata.com)",
+    "지형 높이: Terrain Tiles (AWS Open Data, Mapzen/Tilezen)",
+    "Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich;",
+    "Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers;",
+    "Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration",
+    "Norway terrain data © Kartverket;",
+    "United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved;",
+    "United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.",
+    "ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736;",
+    "Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017;",
+    "Canada terrain data contains information licensed under the Open Government Licence – Canada;",
+    "Mexico terrain data source: INEGI, Continental relief, 2016;",
+    "New Zealand terrain data Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (All rights reserved);"
+   ]
+  },
+  {
+   "title": "재질 사진 (Poly Haven, CC0)",
+   "lines": [
+    "Amal Kumar: Clay Roof Tiles 02, Painted Plaster Wall",
+    "Charlotte Baglioni: Leafy Grass, Withered Grass",
+    "Dario Barresi: Rock Face 03",
+    "Dimitrios Savva: Thatch Roof Angled, Weathered Brown Planks",
+    "Rico Cilliers: Weathered Brown Planks, Rock Face 03, Rough Linen",
+    "Rob Tuytel: Roof Slates 03, Thatch Roof Angled, White Rough Plaster, Plastered Stone Wall, Cobblestone Floor 04, Medieval Blocks 03, Castle Wall Slates, White Sandstone Blocks 02, Red Brick 03, Brown Planks 03, Old Planks 02, Wood Planks Grey, Coast Sand 01, Aerial Grass Rock, Snow 02, Forest Ground 01, Bark Brown 02",
+    "colormass: Rough Linen"
+   ]
+  },
+  {
+   "title": "글꼴 (SIL Open Font License 1.1)",
+   "lines": [
+    "고운바탕: Copyright 2021 The Gowun Batang Project Authors (https://github.com/yangheeryu/Gowun-Batang)",
+    "Noto Sans KR: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. 굵기를 두 가지로 고정해 씀",
+    "송명: Copyright 2018 The SongMyung Project Authors"
+   ]
+  },
+  {
+   "title": "엔진과 도구",
+   "lines": [
+    "Unity 6, Universal Render Pipeline",
+    "Blender로 만든 모델, 파이썬으로 합성한 소리"
+   ]
+  }
+ ]
+}

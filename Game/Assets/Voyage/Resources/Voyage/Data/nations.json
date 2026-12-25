@@ -1,0 +1,191 @@
+[
+ {
+  "id": "por",
+  "name": "포르투갈",
+  "adj": "포르투갈의",
+  "color": "#0b6b3a",
+  "color2": "#f2f2f2",
+  "flag": "cross",
+  "capital": "lisbon"
+ },
+ {
+  "id": "esp",
+  "name": "에스파냐",
+  "adj": "에스파냐의",
+  "color": "#b5202a",
+  "color2": "#f3c623",
+  "flag": "saltire",
+  "capital": "seville"
+ },
+ {
+  "id": "fra",
+  "name": "프랑스",
+  "adj": "프랑스의",
+  "color": "#20408f",
+  "color2": "#f3d14b",
+  "flag": "dots",
+  "capital": "marseille"
+ },
+ {
+  "id": "eng",
+  "name": "잉글랜드",
+  "adj": "잉글랜드의",
+  "color": "#f4f4f4",
+  "color2": "#c0202a",
+  "flag": "cross",
+  "capital": "london"
+ },
+ {
+  "id": "sco",
+  "name": "스코틀랜드",
+  "adj": "스코틀랜드의",
+  "color": "#2359a8",
+  "color2": "#f4f4f4",
+  "flag": "saltire",
+  "capital": "leith"
+ },
+ {
+  "id": "ned",
+  "name": "저지대",
+  "adj": "저지대의",
+  "color": "#e07a1c",
+  "color2": "#f4f4f4",
+  "flag": "bars",
+  "capital": "antwerp"
+ },
+ {
+  "id": "han",
+  "name": "한자동맹",
+  "adj": "한자동맹의",
+  "color": "#f4f4f4",
+  "color2": "#b5202a",
+  "flag": "half",
+  "capital": "lubeck"
+ },
+ {
+  "id": "den",
+  "name": "덴마크·노르웨이",
+  "adj": "덴마크의",
+  "color": "#c0202a",
+  "color2": "#f4f4f4",
+  "flag": "cross",
+  "capital": "copenhagen"
+ },
+ {
+  "id": "swe",
+  "name": "스웨덴",
+  "adj": "스웨덴의",
+  "color": "#2461a8",
+  "color2": "#f3c623",
+  "flag": "cross",
+  "capital": "stockholm"
+ },
+ {
+  "id": "pol",
+  "name": "폴란드·프로이센",
+  "adj": "폴란드의",
+  "color": "#d8d8d8",
+  "color2": "#c0202a",
+  "flag": "half",
+  "capital": "danzig"
+ },
+ {
+  "id": "liv",
+  "name": "리보니아",
+  "adj": "리보니아의",
+  "color": "#f4f4f4",
+  "color2": "#111111",
+  "flag": "cross",
+  "capital": "riga"
+ },
+ {
+  "id": "gen",
+  "name": "제노바",
+  "adj": "제노바의",
+  "color": "#f4f4f4",
+  "color2": "#c0202a",
+  "flag": "cross",
+  "capital": "genoa"
+ },
+ {
+  "id": "ven",
+  "name": "베네치아",
+  "adj": "베네치아의",
+  "color": "#8f1f24",
+  "color2": "#e8c04a",
+  "flag": "lion",
+  "capital": "venice"
+ },
+ {
+  "id": "pap",
+  "name": "교황령",
+  "adj": "교황령의",
+  "color": "#f3e27a",
+  "color2": "#f4f4f4",
+  "flag": "half",
+  "capital": "ancona"
+ },
+ {
+  "id": "flo",
+  "name": "피렌체",
+  "adj": "피렌체의",
+  "color": "#f4f4f4",
+  "color2": "#b5202a",
+  "flag": "disc",
+  "capital": "livorno"
+ },
+ {
+  "id": "rag",
+  "name": "라구사",
+  "adj": "라구사의",
+  "color": "#f4f4f4",
+  "color2": "#2461a8",
+  "flag": "bars",
+  "capital": "ragusa"
+ },
+ {
+  "id": "kni",
+  "name": "성 요한 기사단",
+  "adj": "기사단의",
+  "color": "#b5202a",
+  "color2": "#f4f4f4",
+  "flag": "cross",
+  "capital": "birgu"
+ },
+ {
+  "id": "ott",
+  "name": "오스만",
+  "adj": "오스만의",
+  "color": "#2f7d46",
+  "color2": "#e9d27a",
+  "flag": "crescent",
+  "capital": "istanbul"
+ },
+ {
+  "id": "alg",
+  "name": "알제",
+  "adj": "알제의",
+  "color": "#2f6f8f",
+  "color2": "#f4f4f4",
+  "flag": "crescent",
+  "capital": "algiers"
+ },
+ {
+  "id": "haf",
+  "name": "하프스 왕조",
+  "adj": "하프스의",
+  "color": "#e9d27a",
+  "color2": "#b5202a",
+  "flag": "crescent",
+  "capital": "tunis"
+ },
+ {
+  "id": "pir",
+  "name": "해적",
+  "adj": "해적의",
+  "color": "#16161a",
+  "color2": "#d9d4c7",
+  "flag": "skull",
+  "capital": ""
+ }
+]
