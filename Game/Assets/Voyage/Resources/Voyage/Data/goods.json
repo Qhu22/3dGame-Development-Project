@@ -1,0 +1,170 @@
+[
+ {
+  "id": "rye",
+  "name": "호밀",
+  "category": "곡물",
+  "price": 40,
+  "desc": "",
+  "icon": "rye"
+ },
+ {
+  "id": "wheat",
+  "name": "밀",
+  "category": "곡물",
+  "price": 55,
+  "desc": "",
+  "icon": "wheat"
+ },
+ {
+  "id": "salt",
+  "name": "소금",
+  "category": "식품",
+  "price": 25,
+  "desc": "",
+  "icon": "salt"
+ },
+ {
+  "id": "timber",
+  "name": "목재",
+  "category": "자재",
+  "price": 22,
+  "desc": "",
+  "icon": "timber"
+ },
+ {
+  "id": "tar",
+  "name": "타르와 밀랍",
+  "category": "자재",
+  "price": 70,
+  "desc": "",
+  "icon": "tar"
+ },
+ {
+  "id": "herring",
+  "name": "절인 청어",
+  "category": "식품",
+  "price": 60,
+  "desc": "",
+  "icon": "herring"
+ },
+ {
+  "id": "stockfish",
+  "name": "말린 대구",
+  "category": "식품",
+  "price": 80,
+  "desc": "",
+  "icon": "stockfish"
+ },
+ {
+  "id": "wine",
+  "name": "포도주",
+  "category": "주류",
+  "price": 90,
+  "desc": "",
+  "icon": "wine"
+ },
+ {
+  "id": "oil",
+  "name": "올리브유",
+  "category": "식품",
+  "price": 110,
+  "desc": "",
+  "icon": "oil"
+ },
+ {
+  "id": "wool",
+  "name": "양모",
+  "category": "직물",
+  "price": 160,
+  "desc": "",
+  "icon": "wool"
+ },
+ {
+  "id": "iron",
+  "name": "철",
+  "category": "금속",
+  "price": 95,
+  "desc": "",
+  "icon": "iron"
+ },
+ {
+  "id": "tin",
+  "name": "주석과 납",
+  "category": "금속",
+  "price": 150,
+  "desc": "",
+  "icon": "tin"
+ },
+ {
+  "id": "copper",
+  "name": "구리",
+  "category": "금속",
+  "price": 210,
+  "desc": "",
+  "icon": "copper"
+ },
+ {
+  "id": "alum",
+  "name": "명반",
+  "category": "자재",
+  "price": 130,
+  "desc": "",
+  "icon": "alum"
+ },
+ {
+  "id": "cloth",
+  "name": "모직물",
+  "category": "직물",
+  "price": 320,
+  "desc": "",
+  "icon": "cloth"
+ },
+ {
+  "id": "fur",
+  "name": "모피",
+  "category": "사치품",
+  "price": 420,
+  "desc": "",
+  "icon": "fur"
+ },
+ {
+  "id": "sugar",
+  "name": "설탕",
+  "category": "식품",
+  "price": 300,
+  "desc": "",
+  "icon": "sugar"
+ },
+ {
+  "id": "glass",
+  "name": "유리와 비누",
+  "category": "공예품",
+  "price": 260,
+  "desc": "",
+  "icon": "glass"
+ },
+ {
+  "id": "mastic",
+  "name": "유향 수지",
+  "category": "약재",
+  "price": 380,
+  "desc": "",
+  "icon": "mastic"
+ },
+ {
+  "id": "silk",
+  "name": "비단",
+  "category": "사치품",
+  "price": 900,
+  "desc": "",
+  "icon": "silk"
+ },
+ {
+  "id": "pepper",
+  "name": "후추와 향신료",
+  "category": "사치품",
+  "price": 800,
+  "desc": "",
+  "icon": "pepper"
+ }
+]

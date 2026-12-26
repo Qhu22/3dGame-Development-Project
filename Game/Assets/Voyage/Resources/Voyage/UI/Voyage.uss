@@ -1,0 +1,31 @@
+/* Colours come from portolan charts of the time: ink and vellum for surfaces, vermilion, verdigris and gold only where they mean something.
+   vermilion = act or danger, verdigris = gain or safe, gold = money and rank. Never colour alone: always with a sign, icon or word. */
+:root {
+    --ink: #0f1b24; --ink-soft: rgba(15, 27, 36, 0.82); --ink-line: rgba(214, 190, 140, 0.38); --on-ink: #f1e9d6; --on-ink-dim: #b3b9b2;
+    --vellum: #ebdfc4; --vellum-deep: #dccba6; --vellum-line: #b39a6b; --on-vellum: #22262b; --on-vellum-dim: #665a45;
+    --vermilion: #b8372a; --vermilion-bright: #e4644f; --verdigris: #256b5c; --verdigris-bright: #63bfa6; --gold: #a87a1d; --gold-bright: #e3b954;
+    --s1: 4px; --s2: 8px; --s3: 14px; --s4: 22px; --s5: 34px;
+    -unity-font-definition: resource("Voyage/UI/Fonts/NotoSansKR-Text"); color: var(--on-ink); font-size: 20px;
+}
+.fill { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.row { flex-direction: row; align-items: center; } .col { flex-direction: column; } .grow { flex-grow: 1; flex-shrink: 1; } .between { justify-content: space-between; } .center { align-items: center; justify-content: center; } .wrap { flex-wrap: wrap; white-space: normal; } .top { align-items: flex-start; }
+/* surfaces */
+.ink { background-color: var(--ink-soft); border-width: 1px; border-color: var(--ink-line); padding: 12px 16px; color: var(--on-ink); }
+.vellum { background-color: var(--vellum); border-width: 1px; border-color: var(--vellum-line); padding: 22px 26px; color: var(--on-vellum); }
+.shade { background-color: rgba(6, 12, 18, 0.55); }
+.rule { height: 1px; background-color: var(--vellum-line); margin: 10px 0; } .ink .rule { background-color: var(--ink-line); }
+/* text */
+.title { -unity-font-definition: resource("Voyage/UI/Fonts/SongMyung-Regular"); font-size: 46px; } .h1 { -unity-font-definition: resource("Voyage/UI/Fonts/GowunBatang-Bold"); font-size: 32px; } .h2 { -unity-font-definition: resource("Voyage/UI/Fonts/GowunBatang-Bold"); font-size: 24px; }
+.text { font-size: 20px; white-space: normal; } .small { font-size: 17px; } .num { -unity-font-definition: resource("Voyage/UI/Fonts/NotoSansKR-Strong"); -unity-text-align: middle-right; } .strong { -unity-font-definition: resource("Voyage/UI/Fonts/NotoSansKR-Strong"); }
+.dim { color: var(--on-ink-dim); } .vellum .dim { color: var(--on-vellum-dim); } .good { color: var(--verdigris-bright); } .vellum .good { color: var(--verdigris); } .bad { color: var(--vermilion-bright); } .vellum .bad { color: var(--vermilion); } .gold { color: var(--gold-bright); } .vellum .gold { color: var(--gold); }
+/* buttons */
+.btn { min-height: 44px; padding: 6px 20px; margin: 0 8px 0 0; font-size: 20px; border-radius: 3px; border-width: 1px; border-color: var(--ink-line); background-color: rgba(241, 233, 214, 0.08); color: var(--on-ink); transition-property: background-color, translate; transition-duration: 0.12s; }
+.btn:hover { background-color: rgba(241, 233, 214, 0.2); } .btn:active { translate: 0 1px; } .btn:focus { border-color: var(--gold-bright); border-width: 2px; } .btn:disabled { opacity: 0.42; }
+.vellum .btn { background-color: rgba(34, 38, 43, 0.05); border-color: var(--vellum-line); color: var(--on-vellum); } .vellum .btn:hover { background-color: rgba(34, 38, 43, 0.14); } .vellum .btn:focus { border-color: var(--gold); }
+.btn.main, .vellum .btn.main { background-color: var(--vermilion); border-color: var(--vermilion); color: #fff6e8; } .btn.main:hover, .vellum .btn.main:hover { background-color: #cf4636; }
+.btn.tab { border-width: 0 0 3px 0; border-color: rgba(0, 0, 0, 0); background-color: rgba(0, 0, 0, 0); border-radius: 0; } .btn.tab.on, .vellum .btn.tab.on { border-color: var(--vermilion); } .btn.tiny { min-height: 32px; padding: 2px 10px; font-size: 17px; margin: 0 4px 0 0; }
+.keycap { min-width: 30px; height: 30px; padding: 0 8px; -unity-text-align: middle-center; border-width: 1px; border-bottom-width: 3px; border-radius: 4px; border-color: var(--on-ink-dim); font-size: 17px; margin-right: 8px; } .vellum .keycap { border-color: var(--on-vellum-dim); }
+/* meters and lists */
+.meter { height: 10px; background-color: rgba(120, 110, 90, 0.35); flex-grow: 1; } .meter > .bar { height: 100%; background-color: var(--verdigris-bright); } .vellum .meter > .bar { background-color: var(--verdigris); } .meter.warn > .bar { background-color: var(--gold-bright); } .meter.low > .bar { background-color: var(--vermilion-bright); }
+.line { min-height: 48px; flex-direction: row; align-items: center; padding: 4px 10px; border-bottom-width: 1px; border-color: rgba(150, 125, 80, 0.35); } .line:hover { background-color: rgba(34, 38, 43, 0.06); } .line.on { background-color: rgba(184, 55, 42, 0.12); }
+.tip { position: absolute; max-width: 420px; background-color: var(--ink); border-width: 1px; border-color: var(--gold-bright); padding: 8px 12px; font-size: 18px; white-space: normal; color: var(--on-ink); }

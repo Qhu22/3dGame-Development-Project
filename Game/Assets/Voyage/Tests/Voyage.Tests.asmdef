@@ -1,0 +1,36 @@
+{
+  "name": "Voyage.Tests",
+  "rootNamespace": "Voyage",
+  "references": [
+    "Unity.Mathematics",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Voyage.Core",
+    "Voyage.Physics",
+    "Voyage.Sim",
+    "Voyage.World",
+    "Voyage.Ships",
+    "Voyage.Ports",
+    "Voyage.UI",
+    "Voyage.Audio",
+    "Voyage.Game",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

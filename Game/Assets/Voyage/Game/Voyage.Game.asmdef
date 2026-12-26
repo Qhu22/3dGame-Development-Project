@@ -1,0 +1,29 @@
+{
+  "name": "Voyage.Game",
+  "rootNamespace": "Voyage",
+  "references": [
+    "Unity.Mathematics",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.InputSystem",
+    "Voyage.Core",
+    "Voyage.Physics",
+    "Voyage.Sim",
+    "Voyage.World",
+    "Voyage.Ships",
+    "Voyage.Ports",
+    "Voyage.UI",
+    "Voyage.Audio"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

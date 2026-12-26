@@ -1,0 +1,3914 @@
+[
+ {
+  "id": "lisbon",
+  "ko": "리스본",
+  "nation": "por",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.8,
+  "lat": 38.73,
+  "lon": -9.15,
+  "x": -18366.75,
+  "z": -27910.68,
+  "heading": 180.0,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "pepper",
+   "sugar",
+   "salt",
+   "wool",
+   "oil"
+  ],
+  "demand": [
+   "timber",
+   "tar",
+   "stockfish",
+   "iron",
+   "cloth",
+   "copper",
+   "wheat",
+   "glass",
+   "rye"
+  ],
+  "river": null
+ },
+ {
+  "id": "seville",
+  "ko": "세비야",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.05,
+  "lat": 37.39,
+  "lon": -6.0,
+  "x": -14569.0,
+  "z": -29769.39,
+  "heading": 258.75,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "wool",
+   "oil",
+   "wine",
+   "sugar",
+   "pepper"
+  ],
+  "demand": [
+   "rye",
+   "timber",
+   "tar",
+   "stockfish",
+   "iron",
+   "cloth",
+   "copper",
+   "wheat",
+   "glass"
+  ],
+  "river": [
+   [
+    -15209.9,
+    -30409.1
+   ],
+   [
+    -15126.8,
+    -30347.5
+   ],
+   [
+    -15062.5,
+    -30283.1
+   ],
+   [
+    -14998.2,
+    -30218.8
+   ],
+   [
+    -14933.9,
+    -30154.5
+   ],
+   [
+    -14869.6,
+    -30090.2
+   ],
+   [
+    -14805.3,
+    -30025.9
+   ],
+   [
+    -14741.0,
+    -29961.6
+   ],
+   [
+    -14676.6,
+    -29897.3
+   ],
+   [
+    -14634.4,
+    -29833.0
+   ],
+   [
+    -14631.1,
+    -29762.6
+   ],
+   [
+    -14631.1,
+    -29744.5
+   ]
+  ]
+ },
+ {
+  "id": "cadiz",
+  "ko": "카디스",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.1,
+  "lat": 36.53,
+  "lon": -6.3,
+  "x": -14962.5,
+  "z": -30970.21,
+  "heading": 213.75,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "salt",
+   "wine",
+   "oil",
+   "wool"
+  ],
+  "demand": [
+   "iron",
+   "cloth",
+   "copper",
+   "wheat",
+   "glass",
+   "rye",
+   "timber",
+   "tar"
+  ],
+  "river": null
+ },
+ {
+  "id": "coruna",
+  "ko": "라코루냐",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "biscay",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.3,
+  "lat": 43.37,
+  "lon": -8.4,
+  "x": -17391.0,
+  "z": -20896.09,
+  "heading": 326.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wine",
+   "iron",
+   "salt"
+  ],
+  "demand": [
+   "mastic",
+   "herring",
+   "cloth",
+   "oil",
+   "silk"
+  ],
+  "river": null
+ },
+ {
+  "id": "bilbao",
+  "ko": "빌바오",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "biscay",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.5,
+  "lat": 43.26,
+  "lon": -2.92,
+  "x": -11280.0,
+  "z": -21098.17,
+  "heading": 22.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "iron",
+   "wool",
+   "wine",
+   "salt"
+  ],
+  "demand": [
+   "silk",
+   "mastic",
+   "herring",
+   "cloth",
+   "oil"
+  ],
+  "river": [
+   [
+    -11329.7,
+    -20848.0
+   ],
+   [
+    -11329.7,
+    -20878.8
+   ],
+   [
+    -11320.3,
+    -20900.2
+   ],
+   [
+    -11298.9,
+    -20921.7
+   ],
+   [
+    -11277.5,
+    -20943.1
+   ],
+   [
+    -11256.0,
+    -20964.5
+   ],
+   [
+    -11244.0,
+    -20986.0
+   ],
+   [
+    -11234.6,
+    -21007.4
+   ],
+   [
+    -11213.2,
+    -21028.8
+   ],
+   [
+    -11191.7,
+    -21050.3
+   ],
+   [
+    -11167.3,
+    -21062.3
+   ],
+   [
+    -11158.2,
+    -21062.3
+   ]
+  ]
+ },
+ {
+  "id": "funchal",
+  "ko": "푼샬",
+  "nation": "por",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.9,
+  "lat": 32.65,
+  "lon": -16.92,
+  "x": -26910.0,
+  "z": -36274.44,
+  "heading": 168.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "sugar",
+   "wine",
+   "salt"
+  ],
+  "demand": [
+   "tar",
+   "stockfish",
+   "iron",
+   "cloth",
+   "copper",
+   "wheat"
+  ],
+  "river": null
+ },
+ {
+  "id": "laspalmas",
+  "ko": "라스팔마스",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.6,
+  "lat": 28.13,
+  "lon": -15.44,
+  "x": -25311.0,
+  "z": -42127.98,
+  "heading": 22.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "sugar",
+   "pepper",
+   "oil"
+  ],
+  "demand": [
+   "wheat",
+   "glass",
+   "rye",
+   "timber",
+   "tar",
+   "stockfish"
+  ],
+  "river": null
+ },
+ {
+  "id": "angra",
+  "ko": "앙그라",
+  "nation": "por",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.7,
+  "lat": 38.66,
+  "lon": -27.22,
+  "x": -38519.5,
+  "z": -27945.58,
+  "heading": 202.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wheat",
+   "wool",
+   "sugar"
+  ],
+  "demand": [
+   "tar",
+   "stockfish",
+   "iron",
+   "cloth",
+   "copper",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "safi",
+  "ko": "사피",
+  "nation": "por",
+  "kit": "maghreb",
+  "sea": "iberia",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.4,
+  "lat": 32.28,
+  "lon": -9.23,
+  "x": -18324.75,
+  "z": -36745.8,
+  "heading": 281.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wheat",
+   "sugar",
+   "pepper"
+  ],
+  "demand": [
+   "glass",
+   "rye",
+   "timber",
+   "tar",
+   "stockfish",
+   "iron"
+  ],
+  "river": null
+ },
+ {
+  "id": "ceuta",
+  "ko": "세우타",
+  "nation": "por",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.5,
+  "lat": 35.89,
+  "lon": -5.32,
+  "x": -13882.0,
+  "z": -31994.58,
+  "heading": 78.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "oil",
+   "salt",
+   "wine"
+  ],
+  "demand": [
+   "timber",
+   "tar",
+   "stockfish",
+   "iron",
+   "cloth",
+   "copper"
+  ],
+  "river": null
+ },
+ {
+  "id": "oran",
+  "ko": "오랑",
+  "nation": "esp",
+  "kit": "maghreb",
+  "sea": "westmed",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.5,
+  "lat": 35.7,
+  "lon": -0.63,
+  "x": -8561.75,
+  "z": -32038.1,
+  "heading": 337.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wheat",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "wool",
+   "tin",
+   "sugar",
+   "glass",
+   "mastic"
+  ],
+  "river": null
+ },
+ {
+  "id": "algiers",
+  "ko": "알제",
+  "nation": "alg",
+  "kit": "maghreb",
+  "sea": "westmed",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.9,
+  "lat": 36.73,
+  "lon": 3.09,
+  "x": -4442.75,
+  "z": -30601.84,
+  "heading": 45.0,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "wheat",
+   "oil",
+   "alum",
+   "silk"
+  ],
+  "demand": [
+   "wool",
+   "tin",
+   "sugar",
+   "glass",
+   "mastic"
+  ],
+  "river": null
+ },
+ {
+  "id": "tunis",
+  "ko": "튀니스",
+  "nation": "haf",
+  "kit": "maghreb",
+  "sea": "westmed",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.2,
+  "lat": 36.81,
+  "lon": 10.18,
+  "x": 3721.5,
+  "z": -30653.49,
+  "heading": 11.25,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "oil",
+   "wheat",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "wool",
+   "tin",
+   "sugar",
+   "glass",
+   "mastic"
+  ],
+  "river": [
+   [
+    3762.3,
+    -30559.2
+   ],
+   [
+    3736.8,
+    -30559.2
+   ],
+   [
+    3720.7,
+    -30559.2
+   ],
+   [
+    3704.7,
+    -30559.2
+   ],
+   [
+    3688.6,
+    -30559.2
+   ],
+   [
+    3672.5,
+    -30559.2
+   ],
+   [
+    3656.4,
+    -30559.2
+   ],
+   [
+    3640.4,
+    -30559.2
+   ],
+   [
+    3624.3,
+    -30559.2
+   ],
+   [
+    3608.2,
+    -30559.2
+   ],
+   [
+    3592.1,
+    -30559.2
+   ],
+   [
+    3569.3,
+    -30559.2
+   ]
+  ]
+ },
+ {
+  "id": "tripoli",
+  "ko": "트리폴리",
+  "nation": "kni",
+  "kit": "maghreb",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.1,
+  "lat": 32.89,
+  "lon": 13.19,
+  "x": 6941.75,
+  "z": -35909.34,
+  "heading": 348.75,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "oil",
+   "salt",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "tin",
+   "sugar",
+   "glass",
+   "mastic",
+   "wool"
+  ],
+  "river": null
+ },
+ {
+  "id": "valencia",
+  "ko": "발렌시아",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.05,
+  "lat": 39.47,
+  "lon": -0.38,
+  "x": -8236.5,
+  "z": -26749.91,
+  "heading": 90.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "silk",
+   "oil",
+   "alum",
+   "wheat"
+  ],
+  "demand": [
+   "sugar",
+   "glass",
+   "mastic",
+   "wool",
+   "tin"
+  ],
+  "river": null
+ },
+ {
+  "id": "barcelona",
+  "ko": "바르셀로나",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "westmed",
+  "size": 3,
+  "tier": 2,
+  "hill": 0.2,
+  "lat": 41.38,
+  "lon": 2.18,
+  "x": -5400.5,
+  "z": -23948.95,
+  "heading": 135.0,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "cloth",
+   "wine",
+   "wheat",
+   "oil",
+   "silk"
+  ],
+  "demand": [
+   "glass",
+   "mastic",
+   "wool",
+   "tin",
+   "sugar"
+  ],
+  "river": null
+ },
+ {
+  "id": "palma",
+  "ko": "팔마",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.2,
+  "lat": 39.57,
+  "lon": 2.65,
+  "x": -4959.75,
+  "z": -26648.08,
+  "heading": 157.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "oil",
+   "silk",
+   "alum",
+   "wheat"
+  ],
+  "demand": [
+   "tin",
+   "sugar",
+   "glass",
+   "mastic",
+   "wool"
+  ],
+  "river": null
+ },
+ {
+  "id": "marseille",
+  "ko": "마르세유",
+  "nation": "fra",
+  "kit": "french",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.4,
+  "lat": 43.3,
+  "lon": 5.37,
+  "x": -1855.75,
+  "z": -21026.36,
+  "heading": 247.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "oil",
+   "salt",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "tin",
+   "sugar",
+   "glass",
+   "mastic",
+   "wool"
+  ],
+  "river": null
+ },
+ {
+  "id": "genoa",
+  "ko": "제노바",
+  "nation": "gen",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.9,
+  "lat": 44.41,
+  "lon": 8.93,
+  "x": 2171.25,
+  "z": -19294.54,
+  "heading": 202.5,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "silk",
+   "alum",
+   "wheat",
+   "oil"
+  ],
+  "demand": [
+   "sugar",
+   "glass",
+   "mastic",
+   "wool",
+   "tin"
+  ],
+  "river": null
+ },
+ {
+  "id": "naples",
+  "ko": "나폴리",
+  "nation": "esp",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 3,
+  "tier": 2,
+  "hill": 0.5,
+  "lat": 40.84,
+  "lon": 14.25,
+  "x": 8156.25,
+  "z": -24755.25,
+  "heading": 168.75,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "silk",
+   "oil",
+   "wine",
+   "alum",
+   "wheat"
+  ],
+  "demand": [
+   "sugar",
+   "glass",
+   "mastic",
+   "wool",
+   "tin"
+  ],
+  "river": null
+ },
+ {
+  "id": "palermo",
+  "ko": "팔레르모",
+  "nation": "esp",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.1,
+  "lat": 38.11,
+  "lon": 13.35,
+  "x": 7187.75,
+  "z": -28690.95,
+  "heading": 45.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wheat",
+   "sugar",
+   "oil",
+   "silk"
+  ],
+  "demand": [
+   "wool",
+   "tin",
+   "glass",
+   "mastic"
+  ],
+  "river": null
+ },
+ {
+  "id": "messina",
+  "ko": "메시나",
+  "nation": "esp",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.5,
+  "lat": 38.19,
+  "lon": 15.55,
+  "x": 9552.75,
+  "z": -28642.5,
+  "heading": 90.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "silk",
+   "oil",
+   "alum",
+   "wheat"
+  ],
+  "demand": [
+   "glass",
+   "mastic",
+   "wool",
+   "tin",
+   "sugar"
+  ],
+  "river": null
+ },
+ {
+  "id": "cagliari",
+  "ko": "칼리아리",
+  "nation": "esp",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.6,
+  "lat": 39.23,
+  "lon": 9.11,
+  "x": 2505.75,
+  "z": -27121.07,
+  "heading": 180.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "salt",
+   "wheat",
+   "alum"
+  ],
+  "demand": [
+   "sugar",
+   "glass",
+   "mastic",
+   "wool",
+   "tin"
+  ],
+  "river": null
+ },
+ {
+  "id": "bordeaux",
+  "ko": "보르도",
+  "nation": "fra",
+  "kit": "french",
+  "sea": "biscay",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.05,
+  "lat": 44.84,
+  "lon": -0.58,
+  "x": -8427.5,
+  "z": -18448.84,
+  "heading": 270.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wine",
+   "iron",
+   "salt"
+  ],
+  "demand": [
+   "silk",
+   "mastic",
+   "herring",
+   "cloth",
+   "oil"
+  ],
+  "river": [
+   [
+    -9100.2,
+    -17375.1
+   ],
+   [
+    -8955.5,
+    -17519.5
+   ],
+   [
+    -8850.3,
+    -17608.9
+   ],
+   [
+    -8766.6,
+    -17712.7
+   ],
+   [
+    -8705.0,
+    -17819.9
+   ],
+   [
+    -8692.6,
+    -17927.1
+   ],
+   [
+    -8672.8,
+    -18034.3
+   ],
+   [
+    -8646.0,
+    -18141.5
+   ],
+   [
+    -8600.5,
+    -18248.7
+   ],
+   [
+    -8521.1,
+    -18355.9
+   ],
+   [
+    -8502.0,
+    -18467.1
+   ],
+   [
+    -8521.4,
+    -18597.0
+   ]
+  ]
+ },
+ {
+  "id": "larochelle",
+  "ko": "라로셸",
+  "nation": "fra",
+  "kit": "french",
+  "sea": "biscay",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.05,
+  "lat": 46.16,
+  "lon": -1.15,
+  "x": -9168.75,
+  "z": -16540.02,
+  "heading": 247.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "salt",
+   "wine",
+   "iron"
+  ],
+  "demand": [
+   "cloth",
+   "oil",
+   "silk",
+   "mastic",
+   "herring"
+  ],
+  "river": null
+ },
+ {
+  "id": "rouen",
+  "ko": "루앙",
+  "nation": "fra",
+  "kit": "french",
+  "sea": "biscay",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.2,
+  "lat": 49.44,
+  "lon": 1.09,
+  "x": -6768.75,
+  "z": -11076.09,
+  "heading": 0.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "cloth",
+   "wine",
+   "iron",
+   "salt"
+  ],
+  "demand": [
+   "mastic",
+   "herring",
+   "oil",
+   "silk"
+  ],
+  "river": [
+   [
+    -7728.2,
+    -10965.3
+   ],
+   [
+    -7603.6,
+    -10965.3
+   ],
+   [
+    -7507.1,
+    -10965.3
+   ],
+   [
+    -7410.7,
+    -10947.2
+   ],
+   [
+    -7314.2,
+    -10943.8
+   ],
+   [
+    -7217.7,
+    -10943.8
+   ],
+   [
+    -7121.3,
+    -10934.5
+   ],
+   [
+    -7024.8,
+    -10924.4
+   ],
+   [
+    -6928.3,
+    -10943.8
+   ],
+   [
+    -6831.9,
+    -10947.9
+   ],
+   [
+    -6701.6,
+    -10986.7
+   ],
+   [
+    -6656.3,
+    -10986.7
+   ]
+  ]
+ },
+ {
+  "id": "london",
+  "ko": "런던",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.05,
+  "lat": 51.51,
+  "lon": -0.13,
+  "x": -7965.25,
+  "z": -7240.14,
+  "heading": 180.0,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "cloth",
+   "tin"
+  ],
+  "demand": [
+   "tar",
+   "herring",
+   "wine",
+   "sugar",
+   "pepper",
+   "alum",
+   "silk",
+   "timber"
+  ],
+  "river": [
+   [
+    -7020.8,
+    -7363.8
+   ],
+   [
+    -7137.3,
+    -7342.3
+   ],
+   [
+    -7225.8,
+    -7342.3
+   ],
+   [
+    -7314.2,
+    -7342.3
+   ],
+   [
+    -7402.6,
+    -7378.5
+   ],
+   [
+    -7491.1,
+    -7385.2
+   ],
+   [
+    -7579.5,
+    -7370.5
+   ],
+   [
+    -7667.9,
+    -7344.4
+   ],
+   [
+    -7756.4,
+    -7342.3
+   ],
+   [
+    -7844.8,
+    -7342.3
+   ],
+   [
+    -7944.9,
+    -7337.0
+   ],
+   [
+    -8028.3,
+    -7320.9
+   ]
+  ]
+ },
+ {
+  "id": "bristol",
+  "ko": "브리스틀",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.3,
+  "lat": 51.45,
+  "lon": -2.6,
+  "x": -10954.0,
+  "z": -7338.52,
+  "heading": 315.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "cloth",
+   "tin"
+  ],
+  "demand": [
+   "wine",
+   "sugar",
+   "pepper",
+   "alum",
+   "silk",
+   "timber",
+   "tar",
+   "herring"
+  ],
+  "river": null
+ },
+ {
+  "id": "leith",
+  "ko": "리스",
+  "nation": "sco",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.4,
+  "lat": 55.98,
+  "lon": -3.17,
+  "x": -11397.25,
+  "z": 1173.48,
+  "heading": 22.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "herring",
+   "cloth"
+  ],
+  "demand": [
+   "sugar",
+   "pepper",
+   "alum",
+   "silk",
+   "timber",
+   "tar"
+  ],
+  "river": null
+ },
+ {
+  "id": "dublin",
+  "ko": "더블린",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.1,
+  "lat": 53.35,
+  "lon": -6.26,
+  "x": -14741.5,
+  "z": -4098.55,
+  "heading": 78.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "tin",
+   "cloth"
+  ],
+  "demand": [
+   "pepper",
+   "alum",
+   "silk",
+   "timber",
+   "tar",
+   "herring"
+  ],
+  "river": null
+ },
+ {
+  "id": "antwerp",
+  "ko": "안트베르펜",
+  "nation": "ned",
+  "kit": "hanse",
+  "sea": "lowcountries",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.0,
+  "lat": 51.22,
+  "lon": 4.4,
+  "x": -3045.0,
+  "z": -7850.68,
+  "heading": 33.75,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "cloth",
+   "copper",
+   "pepper",
+   "herring"
+  ],
+  "demand": [
+   "wine",
+   "wool",
+   "tin",
+   "sugar",
+   "alum",
+   "oil",
+   "silk",
+   "rye",
+   "timber",
+   "tar"
+  ],
+  "river": [
+   [
+    -3569.3,
+    -7063.7
+   ],
+   [
+    -3475.6,
+    -7157.4
+   ],
+   [
+    -3400.5,
+    -7230.5
+   ],
+   [
+    -3325.5,
+    -7285.7
+   ],
+   [
+    -3250.5,
+    -7330.3
+   ],
+   [
+    -3175.4,
+    -7393.3
+   ],
+   [
+    -3122.5,
+    -7468.3
+   ],
+   [
+    -3118.8,
+    -7543.3
+   ],
+   [
+    -3088.3,
+    -7618.4
+   ],
+   [
+    -3030.4,
+    -7693.4
+   ],
+   [
+    -2987.9,
+    -7770.4
+   ],
+   [
+    -2926.2,
+    -7835.4
+   ]
+  ]
+ },
+ {
+  "id": "amsterdam",
+  "ko": "암스테르담",
+  "nation": "ned",
+  "kit": "hanse",
+  "sea": "lowcountries",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.0,
+  "lat": 52.37,
+  "lon": 4.89,
+  "x": -2153.75,
+  "z": -5836.7,
+  "heading": 22.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "herring",
+   "cloth",
+   "copper"
+  ],
+  "demand": [
+   "sugar",
+   "pepper",
+   "alum",
+   "oil",
+   "silk",
+   "rye",
+   "timber",
+   "tar"
+  ],
+  "river": null
+ },
+ {
+  "id": "hamburg",
+  "ko": "함부르크",
+  "nation": "han",
+  "kit": "hanse",
+  "sea": "lowcountries",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.05,
+  "lat": 53.55,
+  "lon": 10.0,
+  "x": 3343.0,
+  "z": -3620.73,
+  "heading": 337.5,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "cloth",
+   "copper",
+   "herring"
+  ],
+  "demand": [
+   "tar",
+   "fur",
+   "stockfish",
+   "salt",
+   "wine",
+   "wool",
+   "tin",
+   "sugar",
+   "pepper",
+   "alum"
+  ],
+  "river": [
+   [
+    2197.3,
+    -2947.7
+   ],
+   [
+    2352.8,
+    -2926.2
+   ],
+   [
+    2470.7,
+    -2926.2
+   ],
+   [
+    2588.6,
+    -2974.5
+   ],
+   [
+    2668.3,
+    -3092.4
+   ],
+   [
+    2760.4,
+    -3210.3
+   ],
+   [
+    2834.1,
+    -3328.2
+   ],
+   [
+    2892.7,
+    -3439.4
+   ],
+   [
+    3006.6,
+    -3502.4
+   ],
+   [
+    3124.5,
+    -3543.9
+   ],
+   [
+    3259.8,
+    -3563.0
+   ],
+   [
+    3376.4,
+    -3547.9
+   ]
+  ]
+ },
+ {
+  "id": "bergen",
+  "ko": "베르겐",
+  "nation": "den",
+  "kit": "nordic",
+  "sea": "norway",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.9,
+  "lat": 60.39,
+  "lon": 5.33,
+  "x": -1800.75,
+  "z": 10632.87,
+  "heading": 270.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "stockfish",
+   "timber"
+  ],
+  "demand": [
+   "rye",
+   "salt",
+   "wine",
+   "cloth"
+  ],
+  "river": [
+   [
+    -2025.8,
+    10901.0
+   ],
+   [
+    -2025.8,
+    10862.1
+   ],
+   [
+    -2025.8,
+    10832.6
+   ],
+   [
+    -2013.8,
+    10803.2
+   ],
+   [
+    -2004.4,
+    10773.7
+   ],
+   [
+    -2004.4,
+    10744.2
+   ],
+   [
+    -2004.1,
+    10714.7
+   ],
+   [
+    -1981.6,
+    10685.3
+   ],
+   [
+    -1952.2,
+    10655.8
+   ],
+   [
+    -1922.7,
+    10642.7
+   ],
+   [
+    -1892.9,
+    10623.3
+   ],
+   [
+    -1875.8,
+    10622.3
+   ]
+  ]
+ },
+ {
+  "id": "hafnarfjordur",
+  "ko": "하프나르피외르뒤르",
+  "nation": "den",
+  "kit": "nordic",
+  "sea": "norway",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.3,
+  "lat": 64.02,
+  "lon": -21.97,
+  "x": -32701.25,
+  "z": 19456.5,
+  "heading": 337.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "stockfish",
+   "timber"
+  ],
+  "demand": [
+   "salt",
+   "wine",
+   "cloth",
+   "rye"
+  ],
+  "river": null
+ },
+ {
+  "id": "copenhagen",
+  "ko": "코펜하겐",
+  "nation": "den",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.0,
+  "lat": 55.68,
+  "lon": 12.57,
+  "x": 6310.25,
+  "z": 594.57,
+  "heading": 90.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "herring",
+   "rye",
+   "tar",
+   "fur"
+  ],
+  "demand": [
+   "salt",
+   "wine",
+   "cloth",
+   "pepper",
+   "silk",
+   "stockfish"
+  ],
+  "river": null
+ },
+ {
+  "id": "lubeck",
+  "ko": "뤼베크",
+  "nation": "han",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.05,
+  "lat": 53.87,
+  "lon": 10.69,
+  "x": 4097.25,
+  "z": -2880.49,
+  "heading": 101.25,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "herring",
+   "tar",
+   "fur",
+   "rye",
+   "timber"
+  ],
+  "demand": [
+   "silk",
+   "stockfish",
+   "salt",
+   "wine",
+   "cloth",
+   "pepper"
+  ],
+  "river": [
+   [
+    4298.2,
+    -2647.5
+   ],
+   [
+    4286.2,
+    -2681.0
+   ],
+   [
+    4262.4,
+    -2705.1
+   ],
+   [
+    4255.3,
+    -2729.3
+   ],
+   [
+    4255.3,
+    -2753.4
+   ],
+   [
+    4252.0,
+    -2777.5
+   ],
+   [
+    4229.9,
+    -2801.6
+   ],
+   [
+    4205.8,
+    -2825.7
+   ],
+   [
+    4191.0,
+    -2849.8
+   ],
+   [
+    4179.0,
+    -2874.0
+   ],
+   [
+    4169.3,
+    -2898.1
+   ],
+   [
+    4148.2,
+    -2926.2
+   ]
+  ]
+ },
+ {
+  "id": "stockholm",
+  "ko": "스톡홀름",
+  "nation": "swe",
+  "kit": "nordic",
+  "sea": "baltic",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.3,
+  "lat": 59.33,
+  "lon": 18.07,
+  "x": 12399.75,
+  "z": 8301.68,
+  "heading": 123.75,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "iron",
+   "copper",
+   "timber",
+   "tar"
+  ],
+  "demand": [
+   "silk",
+   "stockfish",
+   "salt",
+   "wine",
+   "cloth",
+   "pepper"
+  ],
+  "river": [
+   [
+    13087.6,
+    7814.0
+   ],
+   [
+    13009.9,
+    7875.3
+   ],
+   [
+    12950.9,
+    7929.2
+   ],
+   [
+    12892.0,
+    7988.1
+   ],
+   [
+    12833.0,
+    8047.1
+   ],
+   [
+    12781.1,
+    8106.1
+   ],
+   [
+    12736.6,
+    8165.0
+   ],
+   [
+    12677.6,
+    8217.3
+   ],
+   [
+    12618.6,
+    8230.7
+   ],
+   [
+    12559.7,
+    8242.7
+   ],
+   [
+    12494.7,
+    8242.7
+   ],
+   [
+    12444.5,
+    8242.7
+   ]
+  ]
+ },
+ {
+  "id": "visby",
+  "ko": "비스뷔",
+  "nation": "den",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 1,
+  "tier": 1,
+  "hill": 0.3,
+  "lat": 57.63,
+  "lon": 18.3,
+  "x": 12668.5,
+  "z": 4608.61,
+  "heading": 303.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "tar",
+   "timber",
+   "fur"
+  ],
+  "demand": [
+   "pepper",
+   "silk",
+   "stockfish",
+   "salt",
+   "wine",
+   "cloth"
+  ],
+  "river": null
+ },
+ {
+  "id": "danzig",
+  "ko": "단치히",
+  "nation": "pol",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.0,
+  "lat": 54.35,
+  "lon": 18.66,
+  "x": 13183.5,
+  "z": -1949.34,
+  "heading": 33.75,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "rye",
+   "timber",
+   "tar",
+   "fur",
+   "herring"
+  ],
+  "demand": [
+   "cloth",
+   "pepper",
+   "silk",
+   "stockfish",
+   "salt",
+   "wine"
+  ],
+  "river": null
+ },
+ {
+  "id": "riga",
+  "ko": "리가",
+  "nation": "liv",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.0,
+  "lat": 56.95,
+  "lon": 24.11,
+  "x": 19282.75,
+  "z": 3270.91,
+  "heading": 247.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "tar",
+   "fur",
+   "rye",
+   "timber"
+  ],
+  "demand": [
+   "salt",
+   "wine",
+   "cloth",
+   "pepper",
+   "silk",
+   "stockfish"
+  ],
+  "river": [
+   [
+    19047.2,
+    3355.0
+   ],
+   [
+    19075.4,
+    3347.9
+   ],
+   [
+    19094.1,
+    3329.5
+   ],
+   [
+    19112.9,
+    3310.8
+   ],
+   [
+    19131.6,
+    3292.0
+   ],
+   [
+    19150.4,
+    3273.2
+   ],
+   [
+    19169.1,
+    3254.5
+   ],
+   [
+    19187.9,
+    3235.7
+   ],
+   [
+    19206.7,
+    3217.0
+   ],
+   [
+    19218.4,
+    3198.2
+   ],
+   [
+    19224.1,
+    3179.1
+   ],
+   [
+    19240.2,
+    3162.0
+   ]
+  ]
+ },
+ {
+  "id": "reval",
+  "ko": "레발",
+  "nation": "liv",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.4,
+  "lat": 59.44,
+  "lon": 24.75,
+  "x": 19858.75,
+  "z": 8554.67,
+  "heading": 337.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "fur",
+   "tar",
+   "herring",
+   "rye"
+  ],
+  "demand": [
+   "pepper",
+   "silk",
+   "stockfish",
+   "salt",
+   "wine",
+   "cloth"
+  ],
+  "river": null
+ },
+ {
+  "id": "ancona",
+  "ko": "안코나",
+  "nation": "pap",
+  "kit": "italian",
+  "sea": "adriatic",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.6,
+  "lat": 43.62,
+  "lon": 13.52,
+  "x": 7335.0,
+  "z": -20508.39,
+  "heading": 33.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wheat",
+   "copper",
+   "silk"
+  ],
+  "demand": [
+   "pepper",
+   "alum",
+   "mastic",
+   "fur"
+  ],
+  "river": null
+ },
+ {
+  "id": "venice",
+  "ko": "베네치아",
+  "nation": "ven",
+  "kit": "italian",
+  "sea": "adriatic",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.0,
+  "lat": 45.44,
+  "lon": 12.34,
+  "x": 6051.5,
+  "z": -17569.9,
+  "heading": 157.5,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "glass",
+   "silk",
+   "copper"
+  ],
+  "demand": [
+   "pepper",
+   "alum",
+   "wheat",
+   "mastic",
+   "fur"
+  ],
+  "river": null
+ },
+ {
+  "id": "ragusa",
+  "ko": "라구사",
+  "nation": "rag",
+  "kit": "italian",
+  "sea": "adriatic",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.5,
+  "lat": 42.64,
+  "lon": 18.11,
+  "x": 12498.75,
+  "z": -22019.12,
+  "heading": 191.25,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "copper",
+   "silk",
+   "glass"
+  ],
+  "demand": [
+   "mastic",
+   "fur",
+   "pepper",
+   "alum",
+   "wheat"
+  ],
+  "river": null
+ },
+ {
+  "id": "corfu",
+  "ko": "코르푸",
+  "nation": "ven",
+  "kit": "aegean",
+  "sea": "adriatic",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.4,
+  "lat": 39.62,
+  "lon": 19.92,
+  "x": 14315.0,
+  "z": -26509.08,
+  "heading": 225.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "oil",
+   "salt",
+   "glass"
+  ],
+  "demand": [
+   "mastic",
+   "fur",
+   "pepper",
+   "alum",
+   "wheat"
+  ],
+  "river": null
+ },
+ {
+  "id": "birgu",
+  "ko": "비르구",
+  "nation": "kni",
+  "kit": "aegean",
+  "sea": "westmed",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.3,
+  "lat": 35.89,
+  "lon": 14.52,
+  "x": 8460.0,
+  "z": -31818.58,
+  "heading": 45.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wheat",
+   "oil",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "mastic",
+   "wool",
+   "tin",
+   "sugar",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "modon",
+  "ko": "모돈",
+  "nation": "ott",
+  "kit": "aegean",
+  "sea": "levant",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.2,
+  "lat": 36.82,
+  "lon": 21.71,
+  "x": 16526.75,
+  "z": -30519.44,
+  "heading": 247.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "oil",
+   "wine",
+   "pepper"
+  ],
+  "demand": [
+   "glass",
+   "fur",
+   "cloth",
+   "tin",
+   "copper"
+  ],
+  "river": null
+ },
+ {
+  "id": "candia",
+  "ko": "칸디아",
+  "nation": "ven",
+  "kit": "aegean",
+  "sea": "levant",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.2,
+  "lat": 35.34,
+  "lon": 25.13,
+  "x": 20418.25,
+  "z": -32601.7,
+  "heading": 11.25,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wine",
+   "oil",
+   "pepper",
+   "mastic"
+  ],
+  "demand": [
+   "fur",
+   "cloth",
+   "tin",
+   "copper",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "salonica",
+  "ko": "살로니카",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.5,
+  "lat": 40.64,
+  "lon": 22.94,
+  "x": 17856.5,
+  "z": -24996.21,
+  "heading": 146.25,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wool",
+   "wheat",
+   "mastic",
+   "silk"
+  ],
+  "demand": [
+   "oil",
+   "glass",
+   "fur",
+   "cloth",
+   "tin",
+   "copper"
+  ],
+  "river": [
+   [
+    17739.5,
+    -25264.1
+   ],
+   [
+    17770.3,
+    -25233.3
+   ],
+   [
+    17791.8,
+    -25211.8
+   ],
+   [
+    17813.2,
+    -25190.4
+   ],
+   [
+    17834.7,
+    -25169.0
+   ],
+   [
+    17856.1,
+    -25147.5
+   ],
+   [
+    17877.5,
+    -25126.1
+   ],
+   [
+    17889.6,
+    -25104.7
+   ],
+   [
+    17889.6,
+    -25083.2
+   ],
+   [
+    17899.0,
+    -25061.8
+   ],
+   [
+    17923.4,
+    -25037.3
+   ],
+   [
+    17932.5,
+    -25028.3
+   ]
+  ]
+ },
+ {
+  "id": "chios",
+  "ko": "키오스",
+  "nation": "gen",
+  "kit": "aegean",
+  "sea": "levant",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.3,
+  "lat": 38.37,
+  "lon": 26.14,
+  "x": 21532.5,
+  "z": -28318.54,
+  "heading": 90.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "mastic",
+   "alum",
+   "pepper"
+  ],
+  "demand": [
+   "oil",
+   "glass",
+   "fur",
+   "cloth",
+   "tin",
+   "copper"
+  ],
+  "river": null
+ },
+ {
+  "id": "rhodes",
+  "ko": "로도스",
+  "nation": "ott",
+  "kit": "aegean",
+  "sea": "levant",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.2,
+  "lat": 36.43,
+  "lon": 28.22,
+  "x": 23872.5,
+  "z": -31088.13,
+  "heading": 22.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wine",
+   "pepper",
+   "mastic",
+   "silk"
+  ],
+  "demand": [
+   "tin",
+   "copper",
+   "oil",
+   "glass",
+   "fur",
+   "cloth"
+  ],
+  "river": null
+ },
+ {
+  "id": "istanbul",
+  "ko": "이스탄불",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.6,
+  "lat": 41.01,
+  "lon": 28.95,
+  "x": 24627.75,
+  "z": -24480.13,
+  "heading": 90.0,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "silk",
+   "alum",
+   "pepper",
+   "mastic"
+  ],
+  "demand": [
+   "copper",
+   "oil",
+   "glass",
+   "fur",
+   "cloth",
+   "tin"
+  ],
+  "river": null
+ },
+ {
+  "id": "famagusta",
+  "ko": "파마구스타",
+  "nation": "ven",
+  "kit": "aegean",
+  "sea": "levant",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.05,
+  "lat": 35.12,
+  "lon": 33.94,
+  "x": 30329.5,
+  "z": -32904.7,
+  "heading": 56.25,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "sugar",
+   "salt",
+   "alum",
+   "pepper"
+  ],
+  "demand": [
+   "glass",
+   "fur",
+   "cloth",
+   "tin",
+   "copper",
+   "oil"
+  ],
+  "river": null
+ },
+ {
+  "id": "beirut",
+  "ko": "베이루트",
+  "nation": "ott",
+  "kit": "maghreb",
+  "sea": "levant",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.4,
+  "lat": 33.9,
+  "lon": 35.51,
+  "x": 32117.75,
+  "z": -34548.36,
+  "heading": 326.25,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "silk",
+   "pepper",
+   "alum",
+   "mastic"
+  ],
+  "demand": [
+   "tin",
+   "copper",
+   "oil",
+   "glass",
+   "fur",
+   "cloth"
+  ],
+  "river": null
+ },
+ {
+  "id": "alexandria",
+  "ko": "알렉산드리아",
+  "nation": "ott",
+  "kit": "maghreb",
+  "sea": "levant",
+  "size": 3,
+  "tier": 1,
+  "hill": 0.05,
+  "lat": 31.2,
+  "lon": 29.89,
+  "x": 25751.25,
+  "z": -38152.5,
+  "heading": 337.5,
+  "halfQuay": 190,
+  "depth": 235,
+  "supply": [
+   "pepper",
+   "sugar",
+   "silk",
+   "alum",
+   "mastic"
+  ],
+  "demand": [
+   "fur",
+   "cloth",
+   "tin",
+   "copper",
+   "oil",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "caffa",
+  "ko": "카파",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 2,
+  "tier": 1,
+  "hill": 0.4,
+  "lat": 45.03,
+  "lon": 35.38,
+  "x": 31949.5,
+  "z": -18290.9,
+  "heading": 112.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "fur",
+   "salt",
+   "wheat",
+   "pepper"
+  ],
+  "demand": [
+   "glass",
+   "cloth",
+   "tin",
+   "copper",
+   "oil"
+  ],
+  "river": null
+ },
+ {
+  "id": "trabzon",
+  "ko": "트라브존",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 2,
+  "tier": 2,
+  "hill": 0.7,
+  "lat": 41.01,
+  "lon": 39.72,
+  "x": 36810.0,
+  "z": -24480.13,
+  "heading": 0.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "silk",
+   "copper",
+   "alum",
+   "pepper"
+  ],
+  "demand": [
+   "glass",
+   "fur",
+   "cloth",
+   "tin",
+   "oil"
+  ],
+  "river": null
+ },
+ {
+  "id": "sinop",
+  "ko": "시노프",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.2,
+  "lat": 42.03,
+  "lon": 35.15,
+  "x": 31624.75,
+  "z": -23057.47,
+  "heading": 90.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "timber",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "glass",
+   "fur",
+   "cloth",
+   "tin",
+   "copper",
+   "oil"
+  ],
+  "river": null
+ },
+ {
+  "id": "kilia",
+  "ko": "킬리야",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 1,
+  "tier": 2,
+  "hill": 0.0,
+  "lat": 45.45,
+  "lon": 29.27,
+  "x": 25043.75,
+  "z": -17695.86,
+  "heading": 22.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "salt",
+   "wheat",
+   "mastic"
+  ],
+  "demand": [
+   "tin",
+   "copper",
+   "oil",
+   "glass",
+   "fur",
+   "cloth"
+  ],
+  "river": [
+   [
+    25542.8,
+    -17525.2
+   ],
+   [
+    25487.8,
+    -17558.7
+   ],
+   [
+    25442.3,
+    -17603.9
+   ],
+   [
+    25396.7,
+    -17610.9
+   ],
+   [
+    25351.2,
+    -17610.9
+   ],
+   [
+    25305.6,
+    -17610.9
+   ],
+   [
+    25260.1,
+    -17610.9
+   ],
+   [
+    25214.5,
+    -17610.9
+   ],
+   [
+    25169.0,
+    -17610.9
+   ],
+   [
+    25123.4,
+    -17610.9
+   ],
+   [
+    25077.9,
+    -17610.9
+   ],
+   [
+    25049.7,
+    -17610.9
+   ]
+  ]
+ },
+ {
+  "id": "porto",
+  "ko": "포르투",
+  "nation": "por",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 2,
+  "tier": 3,
+  "hill": 0.8,
+  "lat": 41.15,
+  "lon": -8.6108,
+  "x": -17628.15,
+  "z": -24315.19,
+  "heading": 270.0,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wine",
+   "pepper",
+   "oil",
+   "salt"
+  ],
+  "demand": [
+   "wheat",
+   "glass",
+   "rye",
+   "timber",
+   "tar",
+   "stockfish",
+   "iron",
+   "cloth"
+  ],
+  "river": null
+ },
+ {
+  "id": "malaga",
+  "ko": "말라가",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "iberia",
+  "size": 2,
+  "tier": 3,
+  "hill": 0.4,
+  "lat": 36.71944,
+  "lon": -4.42,
+  "x": -12847.5,
+  "z": -30704.66,
+  "heading": 146.25,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "wine",
+   "oil",
+   "salt",
+   "wool"
+  ],
+  "demand": [
+   "cloth",
+   "copper",
+   "wheat",
+   "glass",
+   "rye",
+   "timber",
+   "tar",
+   "stockfish"
+  ],
+  "river": null
+ },
+ {
+  "id": "cartagena",
+  "ko": "카르타헤나",
+  "nation": "esp",
+  "kit": "iberian",
+  "sea": "westmed",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.3,
+  "lat": 37.6019,
+  "lon": -0.9842,
+  "x": -8982.23,
+  "z": -29480.92,
+  "heading": 191.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "alum",
+   "silk",
+   "wheat"
+  ],
+  "demand": [
+   "mastic",
+   "wool",
+   "tin",
+   "sugar",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "saintmalo",
+  "ko": "생말로",
+  "nation": "fra",
+  "kit": "french",
+  "sea": "biscay",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.1,
+  "lat": 48.6494,
+  "lon": -2.0261,
+  "x": -10154.36,
+  "z": -12313.06,
+  "heading": 315.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "salt",
+   "wine",
+   "iron"
+  ],
+  "demand": [
+   "silk",
+   "mastic",
+   "herring",
+   "cloth",
+   "oil"
+  ],
+  "river": null
+ },
+ {
+  "id": "calais",
+  "ko": "칼레",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "lowcountries",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.0,
+  "lat": 50.94806,
+  "lon": 1.85639,
+  "x": -5786.56,
+  "z": -8283.69,
+  "heading": 337.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "herring",
+   "cloth"
+  ],
+  "demand": [
+   "wine",
+   "tin",
+   "sugar",
+   "pepper",
+   "alum",
+   "oil"
+  ],
+  "river": null
+ },
+ {
+  "id": "plymouth",
+  "ko": "플리머스",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.3,
+  "lat": 50.37139,
+  "lon": -4.14222,
+  "x": -12491.0,
+  "z": -9439.1,
+  "heading": 213.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "tin",
+   "cloth"
+  ],
+  "demand": [
+   "pepper",
+   "alum",
+   "silk",
+   "timber",
+   "tar",
+   "herring"
+  ],
+  "river": null
+ },
+ {
+  "id": "southampton",
+  "ko": "사우샘프턴",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.05,
+  "lat": 50.9025,
+  "lon": -1.40417,
+  "x": -9354.69,
+  "z": -8419.01,
+  "heading": 202.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "cloth",
+   "tin"
+  ],
+  "demand": [
+   "pepper",
+   "alum",
+   "silk",
+   "timber",
+   "tar",
+   "herring"
+  ],
+  "river": [
+   [
+    -9078.8,
+    -8692.9
+   ],
+   [
+    -9123.0,
+    -8671.5
+   ],
+   [
+    -9157.8,
+    -8671.5
+   ],
+   [
+    -9192.7,
+    -8671.5
+   ],
+   [
+    -9227.5,
+    -8651.4
+   ],
+   [
+    -9262.3,
+    -8616.5
+   ],
+   [
+    -9297.2,
+    -8581.7
+   ],
+   [
+    -9332.0,
+    -8546.9
+   ],
+   [
+    -9366.8,
+    -8512.0
+   ],
+   [
+    -9401.7,
+    -8477.2
+   ],
+   [
+    -9436.5,
+    -8442.4
+   ],
+   [
+    -9464.7,
+    -8414.2
+   ]
+  ]
+ },
+ {
+  "id": "newcastle",
+  "ko": "뉴캐슬",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.4,
+  "lat": 54.97389,
+  "lon": -1.61333,
+  "x": -9590.0,
+  "z": -855.83,
+  "heading": 0.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "timber",
+   "cloth",
+   "tin"
+  ],
+  "demand": [
+   "tar",
+   "herring",
+   "wine",
+   "sugar",
+   "pepper",
+   "alum"
+  ],
+  "river": [
+   [
+    -9421.8,
+    -718.2
+   ],
+   [
+    -9455.3,
+    -730.2
+   ],
+   [
+    -9479.4,
+    -754.3
+   ],
+   [
+    -9503.5,
+    -777.4
+   ],
+   [
+    -9527.6,
+    -782.5
+   ],
+   [
+    -9551.7,
+    -782.5
+   ],
+   [
+    -9575.9,
+    -782.5
+   ],
+   [
+    -9600.0,
+    -782.5
+   ],
+   [
+    -9624.1,
+    -782.5
+   ],
+   [
+    -9648.2,
+    -794.5
+   ],
+   [
+    -9672.3,
+    -803.9
+   ],
+   [
+    -9700.5,
+    -803.9
+   ]
+  ]
+ },
+ {
+  "id": "cork",
+  "ko": "코크",
+  "nation": "eng",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.3,
+  "lat": 51.89722,
+  "lon": -8.47,
+  "x": -17325.75,
+  "z": -6537.21,
+  "heading": 180.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "cloth",
+   "tin"
+  ],
+  "demand": [
+   "timber",
+   "tar",
+   "herring",
+   "wine",
+   "sugar",
+   "pepper"
+  ],
+  "river": [
+   [
+    -17160.7,
+    -6849.3
+   ],
+   [
+    -17182.2,
+    -6807.7
+   ],
+   [
+    -17182.2,
+    -6775.6
+   ],
+   [
+    -17182.2,
+    -6743.4
+   ],
+   [
+    -17191.5,
+    -6711.3
+   ],
+   [
+    -17223.7,
+    -6679.1
+   ],
+   [
+    -17255.8,
+    -6647.0
+   ],
+   [
+    -17288.0,
+    -6634.9
+   ],
+   [
+    -17320.2,
+    -6634.9
+   ],
+   [
+    -17352.3,
+    -6634.9
+   ],
+   [
+    -17387.5,
+    -6622.5
+   ],
+   [
+    -17396.5,
+    -6613.5
+   ]
+  ]
+ },
+ {
+  "id": "aberdeen",
+  "ko": "애버딘",
+  "nation": "sco",
+  "kit": "english",
+  "sea": "england",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.2,
+  "lat": 57.15,
+  "lon": -2.11,
+  "x": -10204.75,
+  "z": 3584.59,
+  "heading": 78.75,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "herring",
+   "cloth"
+  ],
+  "demand": [
+   "alum",
+   "silk",
+   "timber",
+   "tar",
+   "wine",
+   "sugar"
+  ],
+  "river": null
+ },
+ {
+  "id": "trondheim",
+  "ko": "트론헤임",
+  "nation": "den",
+  "kit": "nordic",
+  "sea": "norway",
+  "size": 2,
+  "tier": 3,
+  "hill": 0.2,
+  "lat": 63.42972,
+  "lon": 10.39333,
+  "x": 3763.5,
+  "z": 17880.35,
+  "heading": 33.75,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "stockfish",
+   "timber"
+  ],
+  "demand": [
+   "cloth",
+   "rye",
+   "salt",
+   "wine"
+  ],
+  "river": [
+   [
+    2797.6,
+    18489.8
+   ],
+   [
+    2953.0,
+    18446.0
+   ],
+   [
+    3065.9,
+    18406.4
+   ],
+   [
+    3155.3,
+    18291.5
+   ],
+   [
+    3205.6,
+    18173.6
+   ],
+   [
+    3275.2,
+    18055.7
+   ],
+   [
+    3392.5,
+    17983.0
+   ],
+   [
+    3510.4,
+    18020.9
+   ],
+   [
+    3628.3,
+    18070.5
+   ],
+   [
+    3744.2,
+    18062.1
+   ],
+   [
+    3808.5,
+    17957.9
+   ],
+   [
+    3826.6,
+    17889.6
+   ]
+  ]
+ },
+ {
+  "id": "oslo",
+  "ko": "오슬로",
+  "nation": "den",
+  "kit": "nordic",
+  "sea": "norway",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.4,
+  "lat": 59.91333,
+  "lon": 10.73889,
+  "x": 4042.25,
+  "z": 9533.39,
+  "heading": 146.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "timber",
+   "stockfish"
+  ],
+  "demand": [
+   "salt",
+   "wine",
+   "cloth",
+   "rye"
+  ],
+  "river": [
+   [
+    4041.0,
+    8328.5
+   ],
+   [
+    3983.7,
+    8473.2
+   ],
+   [
+    3982.7,
+    8580.4
+   ],
+   [
+    4043.0,
+    8687.5
+   ],
+   [
+    4071.8,
+    8794.7
+   ],
+   [
+    4068.8,
+    8901.9
+   ],
+   [
+    4022.2,
+    9009.1
+   ],
+   [
+    3978.7,
+    9116.3
+   ],
+   [
+    3976.7,
+    9223.5
+   ],
+   [
+    3992.4,
+    9330.7
+   ],
+   [
+    4082.5,
+    9439.9
+   ],
+   [
+    4212.5,
+    9550.4
+   ]
+  ]
+ },
+ {
+  "id": "torshavn",
+  "ko": "토르스하운",
+  "nation": "den",
+  "kit": "nordic",
+  "sea": "norway",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.5,
+  "lat": 62.01167,
+  "lon": -6.7675,
+  "x": -15444.44,
+  "z": 14408.88,
+  "heading": 90.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "timber",
+   "stockfish"
+  ],
+  "demand": [
+   "cloth",
+   "rye",
+   "salt",
+   "wine"
+  ],
+  "river": null
+ },
+ {
+  "id": "vardo",
+  "ko": "바르되",
+  "nation": "den",
+  "kit": "nordic",
+  "sea": "norway",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.1,
+  "lat": 70.37028,
+  "lon": 31.11056,
+  "x": 27080.38,
+  "z": 37895.87,
+  "heading": 112.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "stockfish",
+   "fur",
+   "timber"
+  ],
+  "demand": [
+   "cloth",
+   "rye",
+   "salt",
+   "wine"
+  ],
+  "river": null
+ },
+ {
+  "id": "konigsberg",
+  "ko": "쾨니히스베르크",
+  "nation": "pol",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 2,
+  "tier": 3,
+  "hill": 0.0,
+  "lat": 54.71,
+  "lon": 20.51,
+  "x": 15254.75,
+  "z": -1283.39,
+  "heading": 292.5,
+  "halfQuay": 160,
+  "depth": 195,
+  "supply": [
+   "rye",
+   "tar",
+   "fur",
+   "herring"
+  ],
+  "demand": [
+   "silk",
+   "stockfish",
+   "salt",
+   "wine",
+   "cloth",
+   "pepper"
+  ],
+  "river": [
+   [
+    15102.7,
+    -782.5
+   ],
+   [
+    15163.0,
+    -842.8
+   ],
+   [
+    15188.5,
+    -893.7
+   ],
+   [
+    15188.5,
+    -944.6
+   ],
+   [
+    15188.5,
+    -995.5
+   ],
+   [
+    15188.5,
+    -1046.4
+   ],
+   [
+    15188.5,
+    -1097.3
+   ],
+   [
+    15188.5,
+    -1148.2
+   ],
+   [
+    15188.5,
+    -1199.2
+   ],
+   [
+    15188.5,
+    -1250.1
+   ],
+   [
+    15188.5,
+    -1301.3
+   ],
+   [
+    15188.5,
+    -1318.4
+   ]
+  ]
+ },
+ {
+  "id": "stettin",
+  "ko": "슈테틴",
+  "nation": "han",
+  "kit": "hanse",
+  "sea": "baltic",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.1,
+  "lat": 53.4325,
+  "lon": 14.54806,
+  "x": 8547.57,
+  "z": -3820.92,
+  "heading": 326.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "rye",
+   "timber",
+   "fur"
+  ],
+  "demand": [
+   "cloth",
+   "pepper",
+   "silk",
+   "stockfish",
+   "salt",
+   "wine"
+  ],
+  "river": [
+   [
+    8307.0,
+    -2797.6
+   ],
+   [
+    8326.5,
+    -2914.2
+   ],
+   [
+    8389.8,
+    -3002.6
+   ],
+   [
+    8392.8,
+    -3091.0
+   ],
+   [
+    8394.8,
+    -3179.4
+   ],
+   [
+    8435.0,
+    -3267.9
+   ],
+   [
+    8507.7,
+    -3356.3
+   ],
+   [
+    8540.8,
+    -3444.7
+   ],
+   [
+    8561.6,
+    -3533.2
+   ],
+   [
+    8584.7,
+    -3621.6
+   ],
+   [
+    8549.2,
+    -3711.0
+   ],
+   [
+    8500.0,
+    -3762.3
+   ]
+  ]
+ },
+ {
+  "id": "turku",
+  "ko": "투르쿠",
+  "nation": "swe",
+  "kit": "nordic",
+  "sea": "baltic",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.1,
+  "lat": 60.4517,
+  "lon": 22.2669,
+  "x": 17121.26,
+  "z": 10817.48,
+  "heading": 157.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "timber",
+   "fur",
+   "rye"
+  ],
+  "demand": [
+   "pepper",
+   "silk",
+   "stockfish",
+   "salt",
+   "wine",
+   "cloth"
+  ],
+  "river": [
+   [
+    16453.3,
+    10472.2
+   ],
+   [
+    16547.1,
+    10472.2
+   ],
+   [
+    16622.1,
+    10472.2
+   ],
+   [
+    16697.1,
+    10471.9
+   ],
+   [
+    16772.2,
+    10450.8
+   ],
+   [
+    16847.2,
+    10460.8
+   ],
+   [
+    16918.2,
+    10533.9
+   ],
+   [
+    16940.0,
+    10608.5
+   ],
+   [
+    17008.0,
+    10643.7
+   ],
+   [
+    17083.0,
+    10648.7
+   ],
+   [
+    17140.0,
+    10705.4
+   ],
+   [
+    17182.2,
+    10750.9
+   ]
+  ]
+ },
+ {
+  "id": "livorno",
+  "ko": "리보르노",
+  "nation": "flo",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.0,
+  "lat": 43.55194,
+  "lon": 10.30833,
+  "x": 3699.87,
+  "z": -20614.1,
+  "heading": 247.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "alum",
+   "oil",
+   "silk"
+  ],
+  "demand": [
+   "mastic",
+   "wool",
+   "tin",
+   "sugar",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "bari",
+  "ko": "바리",
+  "nation": "esp",
+  "kit": "italian",
+  "sea": "adriatic",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.0,
+  "lat": 41.12528,
+  "lon": 16.86667,
+  "x": 11100.0,
+  "z": -24308.11,
+  "heading": 22.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "oil",
+   "wheat",
+   "silk"
+  ],
+  "demand": [
+   "pepper",
+   "alum",
+   "mastic",
+   "fur"
+  ],
+  "river": null
+ },
+ {
+  "id": "spalato",
+  "ko": "스팔라토",
+  "nation": "ven",
+  "kit": "italian",
+  "sea": "adriatic",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.3,
+  "lat": 43.51,
+  "lon": 16.44,
+  "x": 10610.0,
+  "z": -20601.17,
+  "heading": 191.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "salt",
+   "wine",
+   "copper"
+  ],
+  "demand": [
+   "wheat",
+   "mastic",
+   "fur",
+   "pepper",
+   "alum"
+  ],
+  "river": [
+   [
+    10558.0,
+    -21019.5
+   ],
+   [
+    10558.0,
+    -20977.9
+   ],
+   [
+    10567.3,
+    -20945.8
+   ],
+   [
+    10579.4,
+    -20913.6
+   ],
+   [
+    10579.4,
+    -20881.5
+   ],
+   [
+    10579.4,
+    -20849.3
+   ],
+   [
+    10579.4,
+    -20817.2
+   ],
+   [
+    10599.5,
+    -20785.0
+   ],
+   [
+    10622.3,
+    -20752.8
+   ],
+   [
+    10622.3,
+    -20720.7
+   ],
+   [
+    10622.3,
+    -20685.5
+   ],
+   [
+    10622.3,
+    -20676.5
+   ]
+  ]
+ },
+ {
+  "id": "athens",
+  "ko": "아테네",
+  "nation": "ott",
+  "kit": "aegean",
+  "sea": "levant",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.3,
+  "lat": 37.943,
+  "lon": 23.64694,
+  "x": 18793.81,
+  "z": -29017.45,
+  "heading": 225.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "oil",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "fur",
+   "cloth",
+   "tin",
+   "copper",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "antalya",
+  "ko": "안탈리아",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.5,
+  "lat": 36.88694,
+  "lon": 30.70333,
+  "x": 26732.25,
+  "z": -30491.32,
+  "heading": 180.0,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "timber",
+   "alum",
+   "silk"
+  ],
+  "demand": [
+   "tin",
+   "copper",
+   "oil",
+   "glass",
+   "fur",
+   "cloth"
+  ],
+  "river": null
+ },
+ {
+  "id": "jaffa",
+  "ko": "야파",
+  "nation": "ott",
+  "kit": "maghreb",
+  "sea": "levant",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.3,
+  "lat": 32.05222,
+  "lon": 34.75306,
+  "x": 31200.19,
+  "z": -37048.51,
+  "heading": 281.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "oil",
+   "pepper",
+   "mastic"
+  ],
+  "demand": [
+   "cloth",
+   "tin",
+   "copper",
+   "glass",
+   "fur"
+  ],
+  "river": null
+ },
+ {
+  "id": "benghazi",
+  "ko": "벵가지",
+  "nation": "ott",
+  "kit": "maghreb",
+  "sea": "levant",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.0,
+  "lat": 32.11667,
+  "lon": 20.06667,
+  "x": 14656.0,
+  "z": -36962.94,
+  "heading": 292.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wool",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "copper",
+   "oil",
+   "glass",
+   "fur",
+   "cloth",
+   "tin"
+  ],
+  "river": null
+ },
+ {
+  "id": "varna",
+  "ko": "바르나",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.2,
+  "lat": 43.21667,
+  "lon": 27.91667,
+  "x": 23553.25,
+  "z": -21221.08,
+  "heading": 101.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wheat",
+   "alum",
+   "pepper"
+  ],
+  "demand": [
+   "fur",
+   "cloth",
+   "tin",
+   "copper",
+   "oil",
+   "glass"
+  ],
+  "river": null
+ },
+ {
+  "id": "azov",
+  "ko": "아조프",
+  "nation": "ott",
+  "kit": "ottoman",
+  "sea": "levant",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.0,
+  "lat": 47.10833,
+  "lon": 39.41806,
+  "x": 36328.32,
+  "z": -15062.24,
+  "heading": 337.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "fur",
+   "stockfish",
+   "mastic"
+  ],
+  "demand": [
+   "cloth",
+   "tin",
+   "copper",
+   "oil",
+   "glass"
+  ],
+  "river": [
+   [
+    36261.5,
+    -14995.5
+   ],
+   [
+    36289.7,
+    -14988.5
+   ],
+   [
+    36308.4,
+    -14970.1
+   ],
+   [
+    36327.2,
+    -14951.3
+   ],
+   [
+    36345.9,
+    -14932.6
+   ],
+   [
+    36364.7,
+    -14914.8
+   ],
+   [
+    36383.5,
+    -14909.8
+   ],
+   [
+    36402.2,
+    -14909.8
+   ],
+   [
+    36421.0,
+    -14909.8
+   ],
+   [
+    36439.7,
+    -14909.8
+   ],
+   [
+    36458.8,
+    -14909.8
+   ],
+   [
+    36475.9,
+    -14909.8
+   ]
+  ]
+ },
+ {
+  "id": "bejaia",
+  "ko": "부지",
+  "nation": "esp",
+  "kit": "maghreb",
+  "sea": "westmed",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.7,
+  "lat": 36.75111,
+  "lon": 5.06417,
+  "x": -2133.81,
+  "z": -30660.21,
+  "heading": 67.5,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "wheat",
+   "silk",
+   "alum"
+  ],
+  "demand": [
+   "glass",
+   "mastic",
+   "wool",
+   "tin",
+   "sugar"
+  ],
+  "river": null
+ },
+ {
+  "id": "ajaccio",
+  "ko": "아작시오",
+  "nation": "gen",
+  "kit": "italian",
+  "sea": "westmed",
+  "size": 1,
+  "tier": 3,
+  "hill": 0.4,
+  "lat": 41.9267,
+  "lon": 8.7369,
+  "x": 1866.01,
+  "z": -22993.8,
+  "heading": 281.25,
+  "halfQuay": 130,
+  "depth": 165,
+  "supply": [
+   "timber",
+   "wine",
+   "wheat"
+  ],
+  "demand": [
+   "wool",
+   "tin",
+   "sugar",
+   "glass",
+   "mastic"
+  ],
+  "river": null
+ }
+]
